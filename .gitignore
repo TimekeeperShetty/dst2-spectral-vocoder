@@ -1,0 +1,11 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+# Ableton analysis sidecars
+*.asd
+
+# ad-hoc renders from the Render cell; the curated demos are committed
+audio/outputs/output_voc*.wav
